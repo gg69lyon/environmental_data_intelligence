@@ -1,0 +1,149 @@
+column,dtype,null_count,null_pct,distinct_count,distinct_pct
+Company,str,0,0.0,83,0.18
+Company Location - Street,str,0,0.0,78,0.16
+Company Location - City,str,0,0.0,74,0.16
+Company Location - State,str,0,0.0,32,0.07
+Company Location - Zip,int64,0,0.0,177,0.37
+Plant,str,0,0.0,640,1.35
+Plant Location - Street,str,0,0.0,640,1.35
+Plant Location - City,str,0,0.0,501,1.06
+Plant Location - State,str,0,0.0,40,0.08
+Plant Location - Zip,int64,0,0.0,596,1.26
+Full Address,str,0,0.0,648,1.37
+Metro/State (within 60 mi),str,0,0.0,72,0.15
+U.S. Region of Plant,str,0,0.0,9,0.02
+EPD Program Operator,str,0,0.0,2,0.0
+EPD Date of Issue,str,0,0.0,834,1.76
+EPD Valid Until Date,str,0,0.0,858,1.81
+Mixture Label,str,0,0.0,16760,35.35
+Mixture Description,str,0,0.0,14220,29.99
+Labeled by Primary Application or Other Label?,bool,0,0.0,2,0.0
+Primary Application?,bool,0,0.0,2,0.0
+Other Application Label?,bool,0,0.0,2,0.0
+Application Category: Structural,bool,0,0.0,2,0.0
+Application Category: Hardscape,bool,0,0.0,2,0.0
+Application Category: Paving,bool,0,0.0,2,0.0
+Application Category: Infrastructure,bool,0,0.0,2,0.0
+Application Category: Filler,bool,0,0.0,2,0.0
+App: Structural (General)?,bool,0,0.0,2,0.0
+"App: Foundation, Footing?",bool,0,0.0,2,0.0
+App: Slab on Grade?,bool,0,0.0,2,0.0
+App: Elevated Horizontal?,bool,0,0.0,2,0.0
+App: Wall?,bool,0,0.0,2,0.0
+App: Column?,bool,0,0.0,2,0.0
+"App: Sidewalk, Curb, and Hardscape?",bool,0,0.0,2,0.0
+App: Paving?,bool,0,0.0,2,0.0
+App: Mass Concrete?,bool,0,0.0,2,0.0
+App: Bridge Deck and Pier?,bool,0,0.0,2,0.0
+App: Cement and Masonry Grout?,bool,0,0.0,2,0.0
+App: Flowable Fill?,bool,0,0.0,2,0.0
+App: Shotcrete?,bool,0,0.0,2,0.0
+App: Lightweight Concrete?,bool,0,0.0,2,0.0
+App: Exterior?,bool,0,0.0,2,0.0
+App: Interior?,bool,0,0.0,2,0.0
+App: Commercial?,bool,0,0.0,2,0.0
+App: Residential?,bool,0,0.0,2,0.0
+Amount of Different Applications,int64,0,0.0,4,0.01
+W/C Specified?,str,0,0.0,33,0.07
+Percent Fly Ash Specified?,str,0,0.0,19,0.04
+Percent Slag Specified?,str,0,0.0,15,0.03
+Concrete Compressive Strength (psi),float64,0,0.0,117,0.25
+Concrete Curation Time,str,0,0.0,12,0.03
+Declared Unit,str,0,0.0,1,0.0
+Product Components,str,0,0.0,1779,3.75
+A1-A3 Global Warming Potential (kg CO2-eq),float64,0,0.0,1175,2.48
+A1 GWP,float64,0,0.0,1031,2.17
+A2 GWP,str,0,0.0,1117,2.36
+A3 GWP,str,0,0.0,201,0.42
+A1-A3 Ozone Depletion Potential (kg CFC-11-eq),float64,0,0.0,1188,2.51
+A1 ODP,float64,0,0.0,1235,2.6
+A2 ODP,str,0,0.0,1713,3.61
+A3 ODP,str,0,0.0,370,0.78
+A1-A3 Acidication Potential (kg SO2-eq),float64,0,0.0,490,1.03
+A1 AP,float64,0,0.0,239,0.5
+A2 AP,str,0,0.0,372,0.78
+A3 AP,str,0,0.0,43,0.09
+A1-A3 Eutrophication Potential (kg N-eq),float64,0,0.0,131,0.28
+A1 EP,float64,0,0.0,109,0.23
+A2 EP,str,0,0.0,61,0.13
+A3 EP,str,0,0.0,23,0.05
+A1-A3 Photochemical Ozone Creation Potential (kg O3-eq),float64,0,0.0,1415,2.98
+A1 POCP,float64,0,0.0,1191,2.51
+A2 POCP,str,0,0.0,1778,3.75
+A3 POCP,str,0,0.0,345,0.73
+"A1-A3 Abiotic Depletion, non-fossil (kg Sb-eq)",float64,0,0.0,2567,5.41
+A1 AD-NF,float64,0,0.0,2607,5.5
+A2 AD-NF,str,0,0.0,1,0.0
+A3 AD-NF,str,0,0.0,523,1.1
+"A1-A3 Abiotic Depletion, fossil (MJ)",str,0,0.0,3540,7.47
+A1 AD-F,str,0,0.0,3047,6.43
+A2 AD-F,str,0,0.0,2194,4.63
+A3 AD-F,str,0,0.0,408,0.86
+Total Waste Disposed (kg),float64,0,0.0,1317,2.78
+A1 Hazardous Waste Disposed (kg),str,0,0.0,2782,5.87
+A2 Hazardous Waste Disposed (kg),str,0,0.0,1,0.0
+A3 Hazardous Waste Disposed (kg),str,0,0.0,32,0.07
+A1-A3 Hazardous Waste Disposed (kg),float64,0,0.0,2575,5.43
+A1 Non-Hazardous Waste Disposed (kg),str,0,0.0,1733,3.66
+A2 Non-Hazardous Waste Disposed (kg),str,0,0.0,1,0.0
+A3 Non-Hazardous Waste Disposed (kg),str,0,0.0,924,1.95
+A1-A3 Non-Hazardous Waste Disposed (kg),float64,0,0.0,1636,3.45
+A1-A3 Consumption of Freshwater (m3),float64,0,0.0,603,1.27
+A1 Consumption of Freshwater,str,0,0.0,589,1.24
+A2 Consumption of Freshwater,str,0,0.0,7,0.01
+A3 Consumption of Freshwater,str,0,0.0,134,0.28
+Percent Mixing Truck Energy (%),str,18276,38.55,2,0.0
+LCI - Manufacturing Variability (%),str,18300,38.6,2,0.0
+LCI - Cement Accounts for X Percent (%),str,3608,7.61,84,0.18
+LCI - Cement Impact Variation (%),str,25862,54.55,61,0.13
+Primary LCI Data Source for Admixture (accelerating),str,47348,99.86,2,0.0
+Primary LCI Data Source for Admixture (air-entraining),str,29932,63.13,26,0.05
+Primary LCI Data Source for Admixture (hardening accelerator),str,47154,99.45,1,0.0
+Primary LCI Data Source for Admixture (other),str,35717,75.33,10,0.02
+Primary LCI Data Source for Admixture (plasticizing),str,17367,36.63,3,0.01
+Primary LCI Data Source for Admixture (retarding),str,39576,83.47,4,0.01
+Primary LCI Data Source for Admixture (set accelerator),str,46848,98.81,2,0.0
+Primary LCI Data Source for Admixture (superplasticizing),str,35991,75.91,3,0.01
+Primary LCI Data Source for Admixture (waterproofing),str,47160,99.47,3,0.01
+Primary LCI Data Source for Aggregate (crushed),str,21847,46.08,9,0.02
+Primary LCI Data Source for Aggregate (lightweight),str,46626,98.34,3,0.01
+Primary LCI Data Source for Aggregate (natural),str,9694,20.45,9,0.02
+Primary LCI Data Source for Aggregate (other),str,38521,81.25,4,0.01
+Primary LCI Data Source for Aggregate (recycled concrete),str,47309,99.78,3,0.01
+Primary LCI Data Source for Blend of Aggregate,str,45948,96.91,1,0.0
+Primary LCI Data Source for Barge Transport,str,43388,91.51,2,0.0
+Primary LCI Data Source for Carbon Cure,str,46830,98.77,5,0.01
+Primary LCI Data Source for Cleaning Chemicals,str,18574,39.17,1,0.0
+Primary LCI Data Source for CNG Transport,str,47104,99.35,1,0.0
+Primary LCI Data Source for CO2,str,47368,99.91,2,0.0
+Primary LCI Data Source for Diesel,str,1529,3.22,8,0.02
+Primary LCI Data Source for Dolomite,str,47331,99.83,2,0.0
+Primary LCI Data Source for Electricity (FRCC),str,45195,95.32,1,0.0
+Primary LCI Data Source for Electricity (MRO),str,46514,98.1,1,0.0
+Primary LCI Data Source for Electricity (NRCC),str,46302,97.66,1,0.0
+Primary LCI Data Source for Electricity (RCC),str,37600,79.3,2,0.0
+Primary LCI Data Source for Electricity (SERC),str,42783,90.23,3,0.01
+Primary LCI Data Source for Electricity (TRE),str,46734,98.57,2,0.0
+Primary LCI Data Source for Electricity (WECC),str,22213,46.85,8,0.02
+Primary LCI Data Source for Fly Ash,str,24301,51.25,2,0.0
+Primary LCI Data Source for Ground-Glass Pozzolan,str,47400,99.97,1,0.0
+Primary LCI Data Source for Limestone,str,42058,88.71,5,0.01
+Primary LCI Data Source for Microfibers,str,47141,99.43,2,0.0
+Primary LCI Data Source for Municipal Water,str,4355,9.19,13,0.03
+Primary LCI Data Source for Natural Gas,str,32256,68.03,5,0.01
+Primary LCI Data Source for Non-Hazardous Solid Waste,str,6580,13.88,1,0.0
+"Primary LCI Data Source for Oils, Lubricants, and Greases",str,8802,18.56,3,0.01
+"Primary LCI Data Source for Pigment, carbon black",str,47411,100.0,1,0.0
+Primary LCI Data Source for Pigments,str,47391,99.95,2,0.0
+Primary LCI Data Source for Portland Cement,str,6578,13.87,15,0.03
+Primary LCI Data Source for Portland Limestone Cement,str,43177,91.07,13,0.03
+Primary LCI Data Source for Propane,str,39174,82.62,6,0.01
+Primary LCI Data Source for Rail Transport,str,25786,54.39,4,0.01
+Primary LCI Data Source for Renewable Diesel,str,43765,92.31,1,0.0
+Primary LCI Data Source for Ship Transport,str,22407,47.26,4,0.01
+Primary LCI Data Source for Silica Fume,str,47067,99.27,1,0.0
+Primary LCI Data Source for Slag Cement,str,34991,73.8,7,0.01
+Primary LCI Data Source for Steel Fibers,str,47409,99.99,1,0.0
+Primary LCI Data Source for Truck Transport,str,1823,3.84,22,0.05
+Primary LCI Data Source for Any Other Item,str,46429,97.92,15,0.03
+EPD Source Link,str,0,0.0,82,0.17
