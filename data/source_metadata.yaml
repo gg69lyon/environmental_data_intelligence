@@ -1,0 +1,23 @@
+dataset:
+  name: concrete_epd
+
+  description: >
+    Environmental Product Declarations of concrete mixtures in the USA
+  
+  source:
+    platform: Mendeley Data
+    author: Jonathan Broyles
+    url: https://data.mendeley.com/datasets/r4jgxk2mhn/5
+  
+  version: 5
+  published_at: "2026-04-03"
+  license: CC BY 4.0
+
+  file:
+    format: csv
+    original_name: >
+      Compiled_Concrete_EPD_Data_Version_4c_Final_Published.csv
+  
+  ingestion:
+    method: manual_download
+    transformation: none
